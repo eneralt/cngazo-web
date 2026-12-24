@@ -1,0 +1,58 @@
+# CNGAZO
+
+> CNGAZO, S.A. de C.V. es una empresa mexicana (Ciudad de México, fundada en 2008) de movilidad sustentable y energías alternativas: suministra, instala y da servicio a equipos de gas natural comprimido (GNC), gas natural licuado (GNL), hidrógeno y biogás en toda la República Mexicana. Es representante en México de Endurance Energy (China), Biogasclean (Dinamarca) y LUXI (China).
+
+Palabras clave: gas natural comprimido (GNC), gas natural licuado (GNL), gas natural vehicular (GNV), MRU (unidad móvil de reabastecimiento), MRU de GNL, estación integral de GNL, regasificación de GNL, compresores y dispensadores de gas natural, repower a gas natural, conversiones a gas natural y gas LP, hidrógeno, celdas de combustible, electrolizadores, biogás, biometano, desulfuración biológica, México.
+
+English summary: CNGAZO is a Mexican company (Mexico City, founded 2008) that supplies, installs and services CNG, LNG, hydrogen and biogas equipment across Mexico. It represents Endurance Energy, Biogasclean and LUXI in Mexico.
+
+## Páginas
+- [Sitio en español](https://www.cngazo.com/): todas las soluciones, fichas técnicas, videos y formulario de contacto.
+- [Site in English](https://www.cngazo.com/en): English version of the full site.
+- [GAZO, conversiones a gas](https://www.gazo.com.mx/): conversiones de vehículos a gas natural y gas LP; flotas y OEM; proveedor certificado de Nissan.
+
+## Gas natural comprimido (GNC)
+- MRU (unidades móviles de reabastecimiento) Endurance de 400, 700, 1,000, 1,500 y 2,000 Nm³/h sobre plataforma. La de 2,000 Nm³/h llena 4 autobuses en 13 min, hasta 80 autobuses al día; flujo de carga 3–65 kg/min; 4 dispensadores NGV2.
+- MRU de 1,000 Nm³/h: 4 vagonetas en 15 min, más de 50 al día; 2 dispensadores NGV1 con conector a NGV2; cascada de 3,000 L; motor de 45 kW; descarga 25 MPa.
+- MRU de 2,000 Nm³/h en operación en Monterrey, Nuevo León, cargando autobuses de transporte público.
+- Compresores a piso para estaciones fijas desde 3,000 Nm³/h.
+- Entrega 90 días CIF Manzanillo; refacciones por 1.5 años, capacitación y puesta en marcha incluidas.
+- Dispensadores Endurance (número uno mundial en dispensadores de GNC, GNL e hidrógeno): ±1.0%, 2–30 kg/min, 200/250 barg, boquilla NGV1.
+- Skids LUXI de 6 tubos (2,014 Nm³) y 12 tubos (4,030 Nm³), 25 MPa, NOM-012-SCT-2-2017, ISO 11120.
+- Skids LUXI de 40 pies de alta capacidad: 11 tubos (8,489 Nm³, 12,192 × 2,438 × 1,890 mm) y 12 tubos (9,261 Nm³, 12,192 × 2,438 × 2,000 mm), 25 MPa, certificación Bureau Veritas.
+- Estación de descompresión: 30–1,000 m³/h, entrega 2–4 bar, 365 días/24 h.
+
+## Gas natural licuado (GNL)
+- MRU de GNL en contenedor de 40 ft con tanque de 23 m³.
+- LNG Regas MRU: regasificación móvil hasta 500 Nm³/h, salida 20–30 psi.
+- MRU L-CNG: recibe GNL y despacha GNC; 12 autobuses por hora.
+- MRU de GNL (producto destacado): contenedor de 40 ft, tanque de 23 m³, bomba sumergible 0–340 L/min, 2 dispensadores de 10–80 kg/min (ATEX), ISO 16924, ASME Sec. VIII, NFPA 59A; opera de −20 a +45 °C.
+- Estación integral de GNL contenerizada: tanque de 60 m³ SUS304, bomba sumergible, vaporizador y dispensador en un skid; se instala en estaciones de GNC existentes o gasolineras con espacio.
+- Estación L-CNG (recibe GNL, gasifica, almacena y despacha GNC): sobre ruedas como MRU L-CNG o a piso; 12 autobuses por hora, 2 autobuses en 10–15 min; bombas de émbolo 25 MPa; vaporizadores hasta 1,800 Nm³/h; cascada de 3,000 L a 25 MPa; dispensadores NGV2 hasta 70 kg/min.
+- Plantas de regasificación de GNL: referencia con 3 tanques de 60 m³, vaporizadores atmosféricos 4 × 2,200 Nm³/h, bombas de 300 L/min, regulación/medición/odorización de 4,000 Nm³/h a 500–550 psi; NFPA 59A, ASME B31.3.
+- Bunkering de GNL (abastecimiento a barcos): estaciones en tierra, conectadas a muelle y barcazas; tanques de 30–250 m³ a 0.8–1.2 MPa; bombas sumergibles de 300–800 L/min; dispensadores de 80–300 kg/min; equipo contenerizado y abastecimiento desde pipa; CCS, IECEx, NFPA, Código IGF; Endurance con más de 10 proyectos desde 2012.
+- Plantas de extracción de helio a partir del gas natural (Endurance): caso Daqing, China; helio 99.999%, ~100,000 m³/año, procesando más de 360 millones de m³/año de gas natural; deshidrogenación catalítica, destilación criogénica y purificación.
+- Plantas modulares de GNL montadas en skid (skid-mounted), especialidad de Endurance, de 300,000 a 3,000,000 Nm³/día; bunkering de GNL.
+
+## Repower para transporte pesado
+- Cambio de motor diésel por motor Yuchai nacido a gas natural; garantía de fábrica.
+- Precio especial 1.5 MDP + IVA; ahorro de hasta 50% en combustible; retorno estimado 2 años.
+- Autonomía: 500 km promedio (GNC), hasta 1,500 km (GNL).
+
+## Hidrógeno
+- Estaciones Endurance llave en mano a 35 MPa y 70 MPa; compresor hidráulico 500 kg/día; dispensador doble manguera ±1.5%, 0.2–3.6 kg/min.
+- Endurance: primera estación y primer dispensador de hidrógeno de China (Juegos Olímpicos de Beijing 2008); más de 1,500 equipos en más de 20 países; laboratorio con pruebas hasta 100 MPa.
+- Complemento: celdas de combustible Horizon de 80, 120, 240 y 300 kW y electrolizadores AEM (https://www.horizonfuelcell.com/).
+
+## Biogás y biometano (Biogasclean)
+- Desulfuración biológica de H₂S sin químicos; más de 390 plantas en 44 países; >99.9% recuperación de metano; 70–80% menor OPEX; sistema de limpieza QSR®.
+- Purificación a biometano (≥97% CH₄), licuefacción (−162 °C) y metanación biológica.
+- Casos en México: Fypasa (León), Traco Iberia PTAR (Monterrey), ICR Ambiental–Campari, Smith Power Products–Atlatec.
+
+## Contacto
+- LinkedIn: https://www.linkedin.com/company/gazoconversiones/
+- TikTok: https://www.tiktok.com/@cngazo.com.mx
+- Teléfono y WhatsApp: +52 55 1949 5778
+- Oficina: +52 55 8843 7965
+- Correo: contacto@gazo.com.mx
+- Horario: lunes a viernes, 9:00 a 18:00 (Ciudad de México)

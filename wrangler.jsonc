@@ -1,0 +1,11 @@
+{
+  // Nombre del Worker en Cloudflare. DEBE ser igual al nombre del proyecto de cngazo.com
+  // en Cloudflare (Workers & Pages). Si su proyecto se llama distinto, cambie solo esta línea.
+  "name": "cngazo",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
